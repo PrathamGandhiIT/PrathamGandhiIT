@@ -1,96 +1,130 @@
 <div align="center">
 
-# Pratham Gandhi
+# 👨‍💻 Pratham Gandhi
+**B.Tech IT @ CHARUSAT** · **CodeChef 2★** · **Chess.com 1068**
 
-**B.Tech Information Technology @ CHARUSAT**  
-Building software, exploring AI, and solving problems through code.
-
-[![CodeChef](https://img.shields.io/badge/CodeChef-2★-1f8acb?style=flat-square&logo=codechef&logoColor=white)](https://www.codechef.com/)
-[![GitHub](https://img.shields.io/badge/GitHub-PrathamGandhiIT-181717?style=flat-square&logo=github)](https://github.com/PrathamGandhiIT)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/pratham-gandhi-1a68a4372/)
+```text
+algorithms · ai systems · backend architecture · competitive programming
+```
 
 </div>
+
+```bash
+$ whoami
+> Pratham Gandhi — B.Tech IT @ CHARUSAT
+
+$ cat player_status.rpg
++-----------------------------------------------------------------------+
+|  PLAYER: Pratham Gandhi             CLASS: Algorithmist / AI Builder  |
+|  STATUS: Level 20 Developer         ALIGN: Chaotic Productive         |
+|  HP    : [■■■■■■■■■■] 100/100       MANA : [■■■■■■■■■■] 100/100 (☕)  |
++-----------------------------------------------------------------------+
+|  EQUIPPED SKILL TREE                                                  |
+|  [★] Data Structures & Algos    (CodeChef 2★ / LeetCode)| 
+|  [★] Chess & Strategy           (Bullet 1068 · Peak 1108)
+|  [★] Backend Systems            (FastAPI / Django)    |
+|  [★] Applied Machine Learning   (Hackathon Proven)    |
+|  [★] Full-Stack Prototyping     (TS / JS / Python)    |
++-----------------------------------------------------------------------+
+|  ACTIVE QUEST LOG                                                     |
+|  ✔ [COMPLETED] SIH 2026 Hackathon Finalist (Project UDAAN)             |
+|  ✔ [COMPLETED] Bank of Baroda AI Hackathon (Team Cosmo Coders)        |
+|  ✔ [COMPLETED] 1,400+ Bullet Chess victories on Chess.com              |
+|  ▶ [IN PROGRESS] Reach 3★ CodeChef & expand LeetCode rating           |
+|  ▶ [IN PROGRESS] Build high-throughput AI microservices               |
++-----------------------------------------------------------------------+
+```
 
 ---
 
-## About
+### 🏆 achievements & trophies
 
-I'm an undergraduate IT student at CHARUSAT interested in building practical software and understanding how systems work.
-
-- Strengthening my foundation in **data structures, algorithms, and competitive programming**.
-- Exploring **backend development and AI-powered applications**.
-- Learning **DevOps fundamentals** and improving my development workflow.
-- Enjoy collaborating in hackathons, turning problem statements into working prototypes, and learning from feedback.
-
-## Current Focus
-
-| Area | What I'm working on |
-| --- | --- |
-| Problem solving | C++, DSA, and competitive programming |
-| Backend | Python, FastAPI, Django, APIs, and databases |
-| AI / ML | Python-based AI applications and practical integrations |
-| DevOps | Linux, Docker, CI/CD, and deployment fundamentals |
-
-## Tech Stack
-
-**Languages**  
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-
-**Backend, data & tools**  
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-
-## Selected Projects
-
-A mix of individual builds and collaborative hackathon projects.
-
-| Project | Overview | Contribution context |
-| --- | --- | --- |
-| [**UDAAN — Airfare Intelligence**](https://github.com/PrathamGandhiIT/TEAM-TECHIES-UDAAN-SIH26056) | Prototype for monitoring domestic airfare trends and generating an airfare price index. | Team project · Smart India Hackathon 2026 |
-| [**SupplyGuard AI**](https://github.com/PrathamGandhiIT/bob-ai-hackathon-cosmo-coders) | AI-assisted supply-chain control tower for disruption analysis, rerouting, and fleet optimisation. | Team project · IBM Bobathon 2026 · Cosmo Coders |
-| [**AI Study Assistant**](https://github.com/PrathamGandhiIT/AI_SIMPLIFIER) | Offline study assistant with local-model chat and PDF explanations. | Personal project |
-| [**Spotify Lyrics Overlay**](https://github.com/PrathamGandhiIT/-spotify-lyrics-overlay) | Desktop overlay that displays and synchronises lyrics while Spotify is playing. | Personal project |
-
-## Highlights
-
-- **3rd Place — IITRAM Startup Pitch Event:** FinMentor, a financial-learning and market-simulation concept developed with a teammate.
-- **Smart India Hackathon 2026:** Collaborated on UDAAN, a real-time airfare intelligence prototype.
-- **IBM Bobathon 2026:** Contributed as part of Team Cosmo Coders to SupplyGuard AI.
-
-## Competitive Programming
-
-[![CodeChef](https://img.shields.io/badge/CodeChef-2★-5B4638?style=flat-square&logo=codechef&logoColor=white)](https://www.codechef.com/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Practice-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/prathamgandhi008/)
-
-I use competitive programming to sharpen problem-solving, implementation, and algorithmic thinking.
-
-## GitHub Activity
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=PrathamGandhiIT&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" alt="GitHub statistics" />
-
-</div>
-
-## Let's Connect
-
-- **LinkedIn:** [Pratham Gandhi](https://www.linkedin.com/in/pratham-gandhi-1a68a4372/)
-- **Email:** [prathamgandhi0908@gmail.com](mailto:prathamgandhi0908@gmail.com)
-- **GitHub:** [@PrathamGandhiIT](https://github.com/PrathamGandhiIT)
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=PrathamGandhiIT&theme=onedark&no-frame=true&no-bg=true&margin-w=4&row=1&column=7" alt="trophies" />
+</p>
 
 ---
 
-<div align="center">
-  <sub>Curious by nature. Consistent by choice. Always building.</sub>
-</div>
+### 🛠️ things i code with
+
+<p>
+  <img alt="C++" src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" />
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+  <img alt="C" src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" />
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+  <img alt="Django" src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" />
+  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+  <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
+  <img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white" />
+  <img alt="Postman" src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" />
+</p>
+
+---
+
+### 📂 quest log & featured builds
+
+| Project | What it is | Tech |
+|:--------|:-----------|:-----|
+| [**UDAAN — SIH 2026**](https://github.com/PrathamGandhiIT/TEAM-TECHIES-UDAAN-SIH26056) | Smart India Hackathon 2026 submission | TypeScript |
+| [**BOB AI Hackathon**](https://github.com/PrathamGandhiIT/bob-ai-hackathon-cosmo-coders) | Bank of Baroda AI challenge — Team Cosmo Coders | JavaScript |
+| [**AI Simplifier**](https://github.com/PrathamGandhiIT/AI_SIMPLIFIER) | Making complex AI concepts accessible and usable | Python |
+| [**DayFlow**](https://github.com/PrathamGandhiIT/dayflow-2026-odoo) | Human resource management system built during Odoo hackathon | Odoo |
+| [**Spotify Lyrics Overlay**](https://github.com/PrathamGandhiIT/-spotify-lyrics-overlay) | Floating synced lyrics overlay for Spotify | Python |
+| [**VendorBridge**](https://github.com/PrathamGandhiIT/VendorBridge) | Vendor management platform | JavaScript |
+
+---
+
+### ⚔️ competitive programming & strategy
+
+<p>
+  <a href="https://www.codechef.com/users/prathamgandhi"><img alt="CodeChef" src="https://img.shields.io/badge/CodeChef_2★-5B4638?style=flat-square&logo=codechef&logoColor=white" /></a>
+  <a href="https://leetcode.com/u/prathamgandhi008"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-prathamgandhi008-1a1a1a?style=flat-square&logo=leetcode&logoColor=FFA116" /></a>
+  <a href="https://www.chess.com/member/pratham0611"><img alt="Chess.com Bullet" src="https://img.shields.io/badge/Chess.com_Bullet-1068-312e2b?style=flat-square&logo=chess.com&logoColor=7FA650" /></a>
+  <a href="https://www.chess.com/member/pratham0611"><img alt="Chess.com Rapid" src="https://img.shields.io/badge/Rapid-973-312e2b?style=flat-square&logo=chess.com&logoColor=7FA650" /></a>
+</p>
+
+<p align="center">
+  <img src="https://leetcard.jacoblin.cool/prathamgandhi008?theme=dark&font=JetBrains%20Mono&ext=contest" alt="LeetCode Card" width="450" />
+</p>
+
+---
+
+### 🐍 contribution arena
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PrathamGandhiIT/PrathamGandhiIT/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PrathamGandhiIT/PrathamGandhiIT/output/github-contribution-grid-snake.svg">
+    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/PrathamGandhiIT/PrathamGandhiIT/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
+</p>
+
+<p>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=PrathamGandhiIT&show_icons=true&hide_border=true&bg_color=0d1117&title_color=c9d1d9&icon_color=58a6ff&text_color=8b949e&count_private=true&include_all_commits=true" />
+  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=PrathamGandhiIT&hide_border=true&background=0d1117&stroke=30363d&ring=58a6ff&fire=58a6ff&currStreakLabel=c9d1d9&sideLabels=8b949e&dates=8b949e&currStreakNum=c9d1d9&sideNums=c9d1d9" />
+</p>
+
+---
+
+### 🎵 now vibing to
+
+<p align="center">
+  <a href="https://open.spotify.com">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31rv6gtqod3amz5wzwf7egsdfwee&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false" alt="Spotify Now Playing" width="340" />
+  </a>
+</p>
+
+---
+
+<p>
+  <a href="https://www.linkedin.com/in/pratham-gandhi-1a68a43"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:prathamgandhi0908@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
+  <a href="https://github.com/PrathamGandhiIT"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /></a>
+</p>
+
+<sub>learn. build. break. fix. repeat.</sub>
