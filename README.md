@@ -173,8 +173,7 @@ I use competitive programming to sharpen algorithmic thinking, implementation sk
 </p>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=PrathamGandhiIT&show_icons=true&hide_border=true&bg_color=0B1220&title_color=60A5FA&icon_color=38BDF8&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=PrathamGandhiIT&hide_border=true&background=0B1220&stroke=263449&ring=38BDF8&fire=60A5FA&currStreakLabel=C9D1D9&sideLabels=94A3B8&dates=94A3B8&currStreakNum=E2E8F0&sideNums=E2E8F0" alt="GitHub streak statistics" />
+  <sub>For GitHub's contribution totals, use the Contributions calendar on this profile. This animation is a visual summary and may update later.</sub>
 </p>
 
 ## Currently Exploring
